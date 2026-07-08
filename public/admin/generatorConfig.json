@@ -1,0 +1,31 @@
+{
+  "theme": "melhores equipamentos de robôs aspiradores & limpeza",
+  "categories": [
+    {
+      "value": "melhores-equipamentos-de-rob-s-aspiradores-limpeza",
+      "label": "Melhores equipamentos de robôs aspiradores & limpeza"
+    },
+    {
+      "value": "dicas",
+      "label": "Dicas de Melhores equipamentos de robôs aspiradores & limpeza"
+    },
+    {
+      "value": "analises",
+      "label": "Análises e Guias"
+    }
+  ],
+  "images": [
+    {
+      "value": "/recommended-melhores-equipamentos-de-rob-s-aspiradores-limpeza-1.jpg",
+      "label": "Melhores equipamentos de robôs aspiradores & limpeza Premium"
+    },
+    {
+      "value": "/recommended-melhores-equipamentos-de-rob-s-aspiradores-limpeza-2.jpg",
+      "label": "Melhores equipamentos de robôs aspiradores & limpeza Custo-Benefício"
+    },
+    {
+      "value": "/recommended-melhores-equipamentos-de-rob-s-aspiradores-limpeza-3.jpg",
+      "label": "Melhores Melhores equipamentos de robôs aspiradores & limpeza"
+    }
+  ]
+}
